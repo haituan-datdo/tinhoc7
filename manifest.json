@@ -1,0 +1,16 @@
+{
+  "name": "Hành trình Tin học 7",
+  "short_name": "Tin học 7",
+  "description": "Học Tin học 7 theo từng bài: 16 bài, 5 chủ đề",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#a9d2f5",
+  "theme_color": "#2f6fe0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
